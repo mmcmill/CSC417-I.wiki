@@ -42,7 +42,7 @@
   * All IO actions must be contained in computation sequences that are clearly separated from the pure functions.
   * All sequences that have IO must be called from the main program
 
-* Map Reduce
+* Map Reduction
   * Input data is divided into blocks
   * A map function applies a given worker function to each block of data
   * A reduce function takes the results and combines them into a coherent output. 
